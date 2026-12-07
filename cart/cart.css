@@ -1,0 +1,170 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f5f7f5;
+    color: #222;
+}
+
+
+
+#cartContainer {
+    width: 100%;
+    min-height: 100vh;
+    padding: 30px 20px;
+}
+
+
+
+#cartContent {
+    min-height: 100px;
+    width: 100%;
+    max-width: 1000px;
+    background-color: white;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+
+
+#ram {
+    display: flex;
+    border: 1px solid #e5e7eb;
+    margin-bottom: 15px;
+    padding: 15px;
+    line-height: 1.8;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border-radius: 12px;
+    background-color: white;
+    transition: 0.3s;
+}
+
+#ram:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transform: translateY(-3px);
+}
+
+
+
+#ram img {
+    height: 150px;
+    width: 150px;
+    object-fit: contain;
+    border-radius: 10px;
+    background-color: #f9fafb;
+    padding: 8px;
+}
+
+
+
+#ram h2 {
+    color: #15803d;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+#ram p {
+    font-size: 14px;
+    color: #555;
+}
+
+#ram p:last-child {
+    font-size: 17px;
+    color: #222;
+}
+
+
+#rmv {
+    width: 100px;
+    padding: 10px;
+    background-color: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#rmv:hover {
+    background-color: #991b1b;
+}
+
+
+
+#totalPrice {
+    width: 100%;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: right;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+#totalPrice h1 {
+    color: #15803d;
+    font-size: 27px;
+}
+
+
+#checkoutButton {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 30px;
+    background-color: #16A34A;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#checkoutButton:hover {
+    background-color: #15803d;
+}
+
+#checkoutButton a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+
+@media(max-width: 700px) {
+
+    #cartContent {
+        padding: 10px;
+    }
+
+    #ram {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    #ram img {
+        height: 180px;
+        width: 180px;
+    }
+
+    #totalPrice {
+        text-align: center;
+    }
+
+    #totalPrice h1 {
+        font-size: 22px;
+    }
+
+}

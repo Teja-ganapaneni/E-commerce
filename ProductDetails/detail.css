@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#box {
+    width: 800px;
+    margin: 50px auto;
+    background-color: lightgoldenrodyellow;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+#boxcontainer {
+    display: flex;
+    gap: 15px;
+}
+
+#imagecontainer {
+    width: 50%;
+}
+
+#imagecontainer img {
+    height: 400px;
+    width: 100%;
+    object-fit: contain;
+}
+
+#detailscontainer {
+    width: 50%;
+    padding: 5px;
+    line-height: 1.8;
+}
+
+#detailscontainer h1 {
+    margin-bottom: 10px;
+}
+
+#btn1,
+#btn2,
+#review {
+    padding: 8px 15px;
+    font-size: medium;
+    border-radius: 7px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#btn1 {
+    background-color: blue;
+}
+
+#btn2 {
+    background-color: red;
+}
+
+#review {
+    background-color: green;
+}
+
+#reviews {
+    margin-top: 20px;
+}
+
+#heading {
+    padding: 10px;
+}
+
+#rating {
+    display: none;
+}
+
+#rating.show {
+    display: block;
+}
+
+#reviewss {
+    line-height: 1.8;
+    padding: 15px;
+    border-bottom: 1px solid gray;
+}
+
+#reviewss h3 {
+    color: red;
+}
+
+/* Responsive Design */
+
+@media(max-width: 850px) {
+
+    #box {
+        width: 95%;
+    }
+
+}
+
+@media(max-width: 600px) {
+
+    #boxcontainer {
+        flex-direction: column;
+    }
+
+    #imagecontainer,
+    #detailscontainer {
+        width: 100%;
+    }
+
+    #imagecontainer img {
+        height: 300px;
+    }
+
+}

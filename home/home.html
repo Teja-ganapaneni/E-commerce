@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <style>
+    
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f8faf8;
+    color: #222;
+}
+
+
+
+nav {
+    min-height: 90px;
+    width: 100%;
+    background-color: #16A34A;
+    color: white;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    padding: 0 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+#logo {
+    flex-basis: 12%;
+    font-size: 38px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#home {
+    flex-basis: 48%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 15px;
+}
+
+#home a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#home a:hover {
+    color: #d1fae5;
+}
+
+#prod {
+    background: transparent !important;
+    border: none;
+    cursor: pointer;
+}
+
+#prod a {
+    color: white;
+}
+
+#s1m {
+    flex-basis: 23%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#search {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+#search input {
+    height: 40px;
+    width: 100%;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    padding: 10px 40px 10px 15px;
+    font-size: 14px;
+}
+
+#search i {
+    position: absolute;
+    right: 15px;
+    color: #16A34A;
+    cursor: pointer;
+}
+
+#cart {
+    flex-basis: 17%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#a1 {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    margin: 5px;
+    font-weight: bold;
+}
+
+#cart i {
+    font-size: 22px;
+}
+
+#cate {
+    display: flex;
+    align-items: center;
+}
+
+
+
+#product {
+    display: none;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 100px;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0fdf4;
+    padding: 30px 15px;
+}
+
+main {
+    min-height: 450px;
+    width: 280px;
+    background-color: white;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+main:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+main img {
+    height: 250px;
+    width: 100%;
+    object-fit: contain;
+    background-color: white;
+    padding: 10px;
+}
+
+#product-info {
+    min-height: 180px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 12px;
+    flex-wrap: wrap;
+    border: none;
+    background-color: white;
+    color: #222;
+    padding: 15px;
+}
+
+#product-info h2 {
+    font-size: 17px;
+}
+
+#btn {
+    height: 35px;
+    width: 120px;
+    background-color: #16A34A;
+    color: white;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#btn:hover {
+    background-color: #15803d;
+}
+
+
+
+#container7 {
+    margin-top: 90px;
+}
+
+#display {
+    width: 100%;
+    overflow: hidden;
+}
+
+#display img {
+    height: 450px;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+
+#img {
+    display: flex;
+    width: max-content;
+    gap: 15px;
+    animation: moveRight 25s linear infinite;
+}
+
+#img img {
+    height: 250px;
+    width: 350px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+#img:hover {
+    animation-play-state: paused;
+}
+
+@keyframes moveRight {
+    from {
+        transform: translateX(-100%);
+    }
+
+    to {
+        transform: translateX(100vw);
+    }
+}
+
+
+#category {
+    padding: 50px 20px;
+    background-color: #f0fdf4;
+    margin-top: 30px;
+}
+
+#category h1 {
+    font-size: 32px;
+    color: #15803d;
+}
+
+
+
+#about-us {
+    padding: 60px 10%;
+    background-color: white;
+    line-height: 1.8;
+    margin-top: 30px;
+}
+
+#about-us h1 {
+    color: #15803d;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+#about-us p {
+    font-size: 16px;
+    color: #555;
+    text-align: left !important;
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+
+#contact-us {
+    margin-top: 30px;
+    min-height: 400px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 30px;
+    padding: 50px 30px;
+    background-color: #14532d;
+    color: white;
+}
+
+.con1 {
+    flex: 1;
+    min-width: 200px;
+    line-height: 1.7;
+    padding: 15px;
+}
+
+.con1 h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #bbf7d0;
+}
+
+.con1 h3 {
+    font-size: 15px;
+    font-weight: normal;
+    color: #ecfdf5;
+}
+
+
+
+@media(max-width: 900px) {
+
+    nav {
+        padding: 10px;
+        flex-wrap: wrap;
+        height: auto;
+    }
+
+    #logo {
+        flex-basis: 100%;
+        text-align: center;
+        font-size: 30px;
+    }
+
+    #home {
+        flex-basis: 100%;
+        margin: 10px 0;
+    }
+
+    #s1m {
+        flex-basis: 65%;
+    }
+
+    #cart {
+        flex-basis: 35%;
+    }
+
+    #container7 {
+        margin-top: 150px;
+    }
+
+    #contact-us {
+        flex-wrap: wrap;
+    }
+
+    .con1 {
+        flex-basis: 40%;
+    }
+}
+
+@media(max-width: 600px) {
+
+    nav {
+        position: relative;
+    }
+
+    #home {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    #home a {
+        font-size: 13px;
+    }
+
+    #s1m {
+        flex-basis: 60%;
+    }
+
+    #cart {
+        flex-basis: 40%;
+        margin: 0;
+        padding: 0;
+    }
+
+    #container7 {
+        margin-top: 0;
+    }
+
+    #display img {
+        height: 250px;
+    }
+
+    #img img {
+        height: 180px;
+        width: 250px;
+    }
+
+    #contact-us {
+        flex-direction: column;
+        padding: 25px 15px;
+    }
+
+    .con1 {
+        width: 100%;
+    }
+
+    #about-us {
+        padding: 35px 20px;
+    }
+
+    #about-us h1 {
+        font-size: 28px;
+    }
+}
+    </style>
+</head>
+<body>
+    <nav>
+<div id="logo">Qmart</div>
+<div id ="home"> <a href="#display">Home</a>
+  <button  style="background-color: black; color:white; border:none; "id="prod"> <a>Product</a></button>
+<a href="#about-us">About us</a>
+<a href="#contact-us">Contact-us</a>
+</div>
+<div id="cate"><div></div></div>
+<div id="s1m"><div id ="search"><input type="text" id="searchProduct" placeholder="Search..."><i class="fa-solid fa-magnifying-glass"></i></div></div>
+<div id="cart"> <div><a id="a1" href="../Register_Login/login.html">login</a><a  id="a1" href="../Register_Login/Regiter.html">SignUp</a></div><a id="a1" href="../cart/cart.html"><i class="fa-solid fa-cart-shopping"></i></a></div>
+
+    </nav>
+<div id="product"></div> 
+
+
+<div id="container7">
+<div id="display">
+    <img src="../img/home.img">
+</div>
+<br>
+<br>
+<div id="img">
+    <img src="../img/01_fresh_fruits_vegetables.png">
+    <img src="../img/02_grocery_delivery.png">
+    <img src="../img/03_daily_essentials.png">
+    <img src="../img/04_weekend_mega_sale.png">
+</div>
+
+<div id="category">
+    <h1 style="text-align: center;">Categories</h1>
+
+</div>
+</div>
+<div id ="about-us">
+    <h1 style="text-align: center;">About-us</h1>
+    <p style="text-align: center;"># About Us
+
+### Welcome to Qmart – Shop Smart. Live Better!
+
+At Qmart, we believe shopping should be simple, convenient and enjoyable. Our goal is to bring everything you need right to your fingertips, making your everyday shopping easier than ever.
+
+We offer a wide range of products, including fresh fruits and vegetables, groceries, dairy products, snacks, beverages, personal care and home essentials.
+
+### Our Mission
+Our mission is to provide customers with quality products at affordable prices while delivering a smooth, reliable and enjoyable online shopping experience.
+
+### Our Vision
+We aim to become a trusted online shopping destination by making everyday essentials accessible to everyone through convenience, quality and great value.
+
+### Why Choose Qmart?
+- **Quality Products:** Carefully selected products for your everyday needs.
+- **Affordable Prices:** Great deals and competitive prices.
+- **Easy Shopping:** A simple and user-friendly shopping experience.
+- **Fast Delivery:** Convenient delivery right to your doorstep.
+- **Customer Satisfaction:** Your happiness is our priority.
+
+### Our Promise
+At Qmart, your satisfaction matters most. We are committed to making your shopping experience better with every order.
+
+**Qmart – Shop Smart. Live Better.**</p>
+</div>
+<div id="contact-us">
+    <div class="con1"><h1>We'd Love to Hear From You!</h1>
+<br>
+<br>
+<h3>Have questions about our products or services? We're always happy to help. Contact us through any of the following options.</h3>
+<br>
+<h3>📧 Email: support@qmart.com</h3>
+<br>
+<h3>📞 Phone: +91 XXXXX XXXXX</h3>
+<br>
+<h3>📍 Address: Your Business Location</h3> </div>
+    <div class="con1"> <h1>Have Any Questions?
+<br>
+<h3>We'd love to hear your feedback, suggestions or queries. Fill out the form below, and our team will get back to you.</h3>
+<br>
+<h3>Full Name</h3>
+<br>
+<h3>Email Address</h3>
+<br>
+<h3>Phone Number</h3>
+<br>
+<h3>Subject</h3>
+<br>
+<h3>Your Message</h3></h1></div>
+    <div class="con1"><h1>We're Here to Help!</h1>
+<br>
+<h3>Your satisfaction is our priority. Our customer support team is dedicated to helping you with:</h3>
+<br>
+<h3>Order-related queries.</h3>
+<br>
+<h3>Product information.</h3>
+<br>
+<h3>Payment assistance.</h3>
+<br>
+<h3>Delivery-related issues.</h3>
+<br>
+<h3>Feedback and suggestions.</h3>
+<br>
+<h3>Thank You for Choosing Qmart!</h3>
+<br>
+<h3>Qmart – Shop Smart. Live Better.</h3> </div>
+</div>
+ <script src="./home.js"></script>
+</body>
+</html>

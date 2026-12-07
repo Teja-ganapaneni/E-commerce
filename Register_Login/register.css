@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    background:linear-gradient(to right, #00ff00, #ff7300, #ffeb00, #2b65ff, #8000ff);
+}
+#login{
+    height: 450px;
+    width: 450px;
+    align-items: center;
+    margin: 100px auto;
+    padding: 50px;
+    line-height: 2;
+    color: white;
+    text-align: center;
+    border-radius: 20px;
+    border: 1px solid;
+    background: #ffffff55;
+}
+#login>input,button{
+    height: 37px;
+    width: 200px;
+    margin-top: 20px;
+    border-radius: 5px;
+    background: #ffffff55;
+    line-height: 3;
+}
+button{
+    background-color: white;
+    align-items: center;
+    align-content: center;
+}
